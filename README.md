@@ -7,8 +7,8 @@
 ![SAP GUI Scripting](https://img.shields.io/badge/SAP%20GUI-Scripting-0FAAFF?logo=sap&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![PyInstaller](https://img.shields.io/badge/packaged%20with-PyInstaller-informational)
-![GUI](RDA_Intercompanias/src/assets/screenshot_GUI_intercompany1.png)
-![GUI](RDA_Intercompanias/src/assets/screenshot_GUI_intercompany2.png)
+![GUI](src/assets/screenshot_GUI_intercompany1.png)
+![GUI](src/assets/screenshot_GUI_intercompany2.png)
 
 ## Why it exists
 
