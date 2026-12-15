@@ -99,12 +99,6 @@ python interfaz_GUI.py     # GUI preview, no SAP needed
 python build_exe.py        # Build → dist\Intercompanias\Intercompanias.exe
 ```
 
-## Roadmap
-
-- Report download failures separately from "no data".
-- Add an automated test suite.
-- Make column mapping independent of SAP language and layout, to support regional rollout.
-
 ## Notes
 
 - **Anonymization.** Company codes, G/L account numbers, and SAP layout-variant names are omitted or replaced with illustrative placeholders. Some in-code identifiers, sheet names, and status messages remain in Spanish, reflecting the tool's original operating environment.
